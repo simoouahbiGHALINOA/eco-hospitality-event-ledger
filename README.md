@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-hospitality-event-ledger) | [README](https://github.com/simoouahbiGHALINOA/eco-hospitality-event-ledger#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-hospitality-event-ledger/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Hospitality Event Ledger
+
+**About 🧭:** ECO-SYS Hospitality project focused on event history 📜 tracking, maintained in a dedicated repository.
+
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-hospitality-event-ledger/](https://simoouahbighalinoa.github.io/eco-hospitality-event-ledger/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥨
+
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
